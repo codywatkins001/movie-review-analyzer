@@ -93,3 +93,15 @@ The AI is not always accurate because movie reviews can contain sarcasm, mixed o
 ## AI Usage
 
 I used ChatGPT to help develop the application, troubleshoot errors, improve the sentiment analysis, and create documentation. I tested the application and made changes throughout development.
+
+## Testing
+
+I used Python's built-in unittest library to test the application.
+The tests check sentiment classification, review history, model
+statistics, menu options, and input validation.
+
+To run the automated tests:
+
+```powershell
+uv run test_app.py
+```
