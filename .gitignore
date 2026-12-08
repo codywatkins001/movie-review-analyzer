@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+.venv/
+__pycache__/
+*.pyc
+review_history.json
+sentiment_model.pkl
+model_stats.json
